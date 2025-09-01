@@ -1,0 +1,74 @@
+[
+{
+  "directory": "/home/rui/dev/mani-expl/build",
+  "command": "/usr/bin/clang++-19 -I/home/rui/dev/mani-expl/src -g -std=gnu++20 -fPIC -Wall -Wextra -pedantic -o CMakeFiles/psl.dir/src/psl/iostream.cpp.o -c /home/rui/dev/mani-expl/src/psl/iostream.cpp",
+  "file": "/home/rui/dev/mani-expl/src/psl/iostream.cpp",
+  "output": "CMakeFiles/psl.dir/src/psl/iostream.cpp.o"
+},
+{
+  "directory": "/home/rui/dev/mani-expl/build",
+  "command": "/usr/bin/clang++-19 -I/home/rui/dev/mani-expl/src -g -std=gnu++20 -fPIC -Wall -Wextra -pedantic -o CMakeFiles/psl.dir/src/psl/fstream.cpp.o -c /home/rui/dev/mani-expl/src/psl/fstream.cpp",
+  "file": "/home/rui/dev/mani-expl/src/psl/fstream.cpp",
+  "output": "CMakeFiles/psl.dir/src/psl/fstream.cpp.o"
+},
+{
+  "directory": "/home/rui/dev/mani-expl/build",
+  "command": "/usr/bin/clang++-19 -I/home/rui/dev/mani-expl/src -g -std=gnu++20 -fPIC -Wall -Wextra -pedantic -o CMakeFiles/psl.dir/src/psl/string.cpp.o -c /home/rui/dev/mani-expl/src/psl/string.cpp",
+  "file": "/home/rui/dev/mani-expl/src/psl/string.cpp",
+  "output": "CMakeFiles/psl.dir/src/psl/string.cpp.o"
+},
+{
+  "directory": "/home/rui/dev/mani-expl/build",
+  "command": "/usr/bin/clang++-19 -I/home/rui/dev/mani-expl/src -g -std=gnu++20 -fPIC -Wall -Wextra -pedantic -o CMakeFiles/psl.dir/src/psl/chrono.cpp.o -c /home/rui/dev/mani-expl/src/psl/chrono.cpp",
+  "file": "/home/rui/dev/mani-expl/src/psl/chrono.cpp",
+  "output": "CMakeFiles/psl.dir/src/psl/chrono.cpp.o"
+},
+{
+  "directory": "/home/rui/dev/mani-expl/build",
+  "command": "/usr/bin/clang++-19 -I/home/rui/dev/mani-expl/src -g -std=gnu++20 -fPIC -Wall -Wextra -pedantic -o CMakeFiles/psl.dir/src/psl/memory.cpp.o -c /home/rui/dev/mani-expl/src/psl/memory.cpp",
+  "file": "/home/rui/dev/mani-expl/src/psl/memory.cpp",
+  "output": "CMakeFiles/psl.dir/src/psl/memory.cpp.o"
+},
+{
+  "directory": "/home/rui/dev/mani-expl/build",
+  "command": "/usr/bin/clang++-19 -I/home/rui/dev/mani-expl/src -g -std=gnu++20 -fPIC -Wall -Wextra -pedantic -o CMakeFiles/psl.dir/src/psl/system.cpp.o -c /home/rui/dev/mani-expl/src/psl/system.cpp",
+  "file": "/home/rui/dev/mani-expl/src/psl/system.cpp",
+  "output": "CMakeFiles/psl.dir/src/psl/system.cpp.o"
+},
+{
+  "directory": "/home/rui/dev/mani-expl/build",
+  "command": "/usr/bin/clang++-19 -I/home/rui/dev/mani-expl/src -g -std=gnu++20 -fPIC -Wall -Wextra -pedantic -o CMakeFiles/psl.dir/src/psl/check.cpp.o -c /home/rui/dev/mani-expl/src/psl/check.cpp",
+  "file": "/home/rui/dev/mani-expl/src/psl/check.cpp",
+  "output": "CMakeFiles/psl.dir/src/psl/check.cpp.o"
+},
+{
+  "directory": "/home/rui/dev/mani-expl/build",
+  "command": "/usr/bin/clang++-19 -I/home/rui/dev/mani-expl/src -g -std=gnu++20 -o CMakeFiles/mani-expl.dir/src/vecmath.cpp.o -c /home/rui/dev/mani-expl/src/vecmath.cpp",
+  "file": "/home/rui/dev/mani-expl/src/vecmath.cpp",
+  "output": "CMakeFiles/mani-expl.dir/src/vecmath.cpp.o"
+},
+{
+  "directory": "/home/rui/dev/mani-expl/build",
+  "command": "/usr/bin/clang++-19 -I/home/rui/dev/mani-expl/src -g -std=gnu++20 -o CMakeFiles/mani-expl.dir/src/fileio.cpp.o -c /home/rui/dev/mani-expl/src/fileio.cpp",
+  "file": "/home/rui/dev/mani-expl/src/fileio.cpp",
+  "output": "CMakeFiles/mani-expl.dir/src/fileio.cpp.o"
+},
+{
+  "directory": "/home/rui/dev/mani-expl/build",
+  "command": "/usr/bin/clang++-19 -I/home/rui/dev/mani-expl/src -g -std=gnu++20 -o CMakeFiles/mani-expl.dir/src/main.cpp.o -c /home/rui/dev/mani-expl/src/main.cpp",
+  "file": "/home/rui/dev/mani-expl/src/main.cpp",
+  "output": "CMakeFiles/mani-expl.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/rui/dev/mani-expl/build",
+  "command": "/usr/bin/clang++-19 -I/home/rui/dev/mani-expl/src -g -std=gnu++20 -o CMakeFiles/mani-expl.dir/src/log.cpp.o -c /home/rui/dev/mani-expl/src/log.cpp",
+  "file": "/home/rui/dev/mani-expl/src/log.cpp",
+  "output": "CMakeFiles/mani-expl.dir/src/log.cpp.o"
+},
+{
+  "directory": "/home/rui/dev/mani-expl/build",
+  "command": "/usr/bin/clang-19 -I/home/rui/dev/mani-expl/src -g -o CMakeFiles/mani-expl.dir/src/glad/glad.c.o -c /home/rui/dev/mani-expl/src/glad/glad.c",
+  "file": "/home/rui/dev/mani-expl/src/glad/glad.c",
+  "output": "CMakeFiles/mani-expl.dir/src/glad/glad.c.o"
+}
+]

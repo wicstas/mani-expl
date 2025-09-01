@@ -1,0 +1,4 @@
+/home/rui/dev/mani-expl/build/CMakeFiles/psl.dir
+/home/rui/dev/mani-expl/build/CMakeFiles/mani-expl.dir
+/home/rui/dev/mani-expl/build/CMakeFiles/edit_cache.dir
+/home/rui/dev/mani-expl/build/CMakeFiles/rebuild_cache.dir
